@@ -9,4 +9,5 @@ https://github.com/tuupola/branca-spec/issues/6
 
 ## Branca
 [Branca](https://branca.io/)  
+[tuupola/branca-spec](https://github.com/tuupola/branca-spec)  
 [hako/branca](https://github.com/hako/branca)  
