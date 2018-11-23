@@ -8,4 +8,5 @@ https://github.com/tuupola/branca-spec/issues/6
 [Docs.rs](https://docs.rs/)
 
 ## Branca
-[Branca](https://branca.io/)
+[Branca](https://branca.io/)  
+[hako/branca](https://github.com/hako/branca)  
