@@ -1,4 +1,4 @@
-## Issue to participation
+## Participation
 https://github.com/tuupola/branca-spec/issues/6
 
 ## How to create Rust library
