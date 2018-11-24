@@ -15,8 +15,8 @@ https://github.com/tuupola/branca-spec/issues/6
 
 ## Articles about Branca
 [Branca as an Alternative to JWT?](https://appelsiini.net/2017/branca-alternative-to-jwt/)  
-[JSON Web Token(JWT)って結局使っていいの？](https://qiita.com/take4s5i/items/009b0b6797b752921a78)  
 
 ## Additional reading
 [No Way, JOSE! Javascript Object Signing and Encryption is a Bad Standard That Everyone Should Avoid](https://paragonie.com/blog/2017/03/jwt-json-web-tokens-is-bad-standard-that-everyone-should-avoid)  
 [Using JSON Web Tokens as API Keys](https://auth0.com/blog/using-json-web-tokens-as-api-keys/)  
+[JSON Web Token(JWT)って結局使っていいの？](https://qiita.com/take4s5i/items/009b0b6797b752921a78)  
