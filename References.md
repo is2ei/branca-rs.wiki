@@ -23,3 +23,6 @@ https://github.com/tuupola/branca-spec/issues/6
 [Using JSON Web Tokens as API Keys](https://auth0.com/blog/using-json-web-tokens-as-api-keys/) 
 [JOSE（JavaScriptオブジェクトへの署名と暗号化）は、絶対に避けるべき悪い標準規格である](https://postd.cc/jwt-json-web-tokens-is-bad-standard-that-everyone-should-avoid/)   
 [JSON Web Token(JWT)って結局使っていいの？](https://qiita.com/take4s5i/items/009b0b6797b752921a78)  
+
+## Base62 supported libraries
+[eknkc/basex](https://github.com/eknkc/basex)  
